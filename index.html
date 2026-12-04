@@ -170,8 +170,6 @@ body{padding-top:var(--alert-h)}
   .alerta{font-size:11.5px;gap:7px}
   .alerta .al-longo{display:none}.alerta .al-curto{display:inline}
 }
-/* proteção básica das fotos da equipe (dificulta salvar/arrastar) */
-.duo-card img,.member .photo img,.portrait img{-webkit-user-drag:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none;pointer-events:none}
 .seg-box{border:1px solid var(--line);border-left:3px solid var(--gold);background:#fff;padding:22px 26px;margin:28px 0;border-radius:2px}
 .seg-box p{margin:0}
 .nowrap,.alerta b{white-space:nowrap}
@@ -246,16 +244,13 @@ body{padding-top:var(--alert-h)}
 .portrait .cap .nm{font-family:'Playfair Display',serif;font-size:1.18rem;color:var(--paper)}
 .portrait .cap .rl{display:block;font-family:'Cinzel',serif;font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold-soft);margin-top:5px}
 .portrait::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(194,160,90,.34);border-radius:10px;pointer-events:none}
-/* duas sócias na home */
-.duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,1.4vw,18px);width:100%;max-width:480px;justify-self:center}
-.duo-card{position:relative;margin:0;border-radius:6px;overflow:hidden;aspect-ratio:3/4;background:linear-gradient(160deg,#1b3743,#0f1c24);box-shadow:0 42px 72px -48px rgba(15,28,36,.65);border:1px solid rgba(231,216,181,.16)}
-.duo-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
-.duo-fb{position:absolute;inset:0;display:none;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 42%,rgba(194,160,90,.14),transparent 60%)}
-.duo-fb .mono{width:54px;height:54px;opacity:.9}
-.duo-card::after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(180deg,transparent 50%,rgba(11,24,32,.92))}
-.duo-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:14px;z-index:3}
-.duo-card figcaption b{display:block;font-family:'Playfair Display',serif;font-size:clamp(.9rem,.85rem + .3vw,1.06rem);color:var(--paper);font-weight:500;line-height:1.15}
-.duo-card figcaption span{display:block;font-family:'Cinzel',serif;font-size:8px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-soft);margin-top:4px}
+/* sócias na home (sem fotos, por segurança: golpistas usavam as imagens) */
+.socias{width:100%;max-width:480px;justify-self:center;border-radius:8px;padding:clamp(28px,3vw,42px);background:radial-gradient(circle at 80% 0,rgba(194,160,90,.14),transparent 55%),linear-gradient(160deg,#1b3743,#0f1c24);box-shadow:0 42px 72px -48px rgba(15,28,36,.65);border:1px solid rgba(231,216,181,.16)}
+.socias .mono{display:block;width:60px;height:48px}
+.socia{padding:22px 0;border-bottom:1px solid rgba(231,216,181,.18)}
+.socia:last-child{border-bottom:0;padding-bottom:0}
+.socia .mname{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,1.1rem + .7vw,1.55rem);color:var(--paper);line-height:1.2}
+.socia .mrole{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.13em;line-height:1.6;text-transform:uppercase;color:var(--gold-soft);margin-top:8px}
 
 /* ============ SITUAÇÕES ============ */
 .situations{display:grid;gap:clamp(14px,1.4vw,20px)}
@@ -465,16 +460,7 @@ body{padding-top:var(--alert-h)}
 @media(min-width:720px){.team{grid-template-columns:repeat(2,1fr)}}
 .member{background:#fff;border:1px solid var(--line);border-radius:8px;transition:.45s var(--ease);overflow:hidden}
 .member:hover{transform:translateY(-6px);box-shadow:0 42px 80px -46px rgba(20,37,46,.55);border-color:rgba(194,160,90,.5)}
-.member .photo{position:relative;aspect-ratio:4/5;background:linear-gradient(160deg,#1b3743,#0f1c24);overflow:hidden}
-.member .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:2;filter:saturate(.94) contrast(1.03)}
-.member .photo .ph-fallback{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:20px}
-.member .photo .ph-fallback .mono{width:64px;height:64px;opacity:.9}
-.member .photo .ph-fallback span{font-family:'Cinzel',serif;font-size:9px;letter-spacing:.2em;color:rgba(231,216,181,.6);text-transform:uppercase}
-.member .photo .ph-fallback .glow{position:absolute;inset:0;background:radial-gradient(circle at 50% 42%,rgba(194,160,90,.14),transparent 60%)}
-.member .photo .edge{position:absolute;inset:12px;border:1px solid rgba(231,216,181,.28);border-radius:4px;z-index:3;pointer-events:none}
-.member .photo .corner{position:absolute;width:20px;height:20px;border:1px solid var(--gold);opacity:.8;z-index:4}
-.member .photo .corner.tl{top:14px;left:14px;border-right:0;border-bottom:0}
-.member .photo .corner.br{bottom:14px;right:14px;border-left:0;border-top:0}
+.member{border-top:3px solid var(--gold)}
 .member .mc{padding:clamp(22px,2vw,28px)}
 .member .mname{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,1.1rem + .8vw,1.6rem);color:var(--ink)}
 .member .mrole{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep);margin-top:8px}
@@ -829,17 +815,16 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           <button class="link-gold" onclick="go('equipe')">Quem conduz →</button>
         </div>
       </div>
-      <div class="duo rv d2">
-        <figure class="duo-card">
-          <img src="andrea-xavier.jpg" alt="Dra. Andrea Xavier" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-          <span class="duo-fb"><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg></span>
-          <figcaption><b>Dra. Andrea Xavier</b></figcaption>
-        </figure>
-        <figure class="duo-card">
-          <img src="ines-ribeiro.jpg" alt="Dra. Inês Ribeiro" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"/>
-          <span class="duo-fb"><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg></span>
-          <figcaption><b>Dra. Inês Ribeiro</b></figcaption>
-        </figure>
+      <div class="socias rv d2">
+        <svg class="mono" viewBox="0 0 120 96" aria-hidden="true"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg>
+        <div class="socia">
+          <div class="mname">Dra. Andrea Xavier</div>
+          <div class="mrole">Advogada · Sócia Fundadora · OAB/SP 114.842</div>
+        </div>
+        <div class="socia">
+          <div class="mname">Dra. Inês Ribeiro</div>
+          <div class="mrole">Advogada · Sócia</div>
+        </div>
       </div>
     </div>
   </div>
@@ -1329,11 +1314,6 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
     <div class="wrap">
       <div class="team stagger rv">
         <div class="member">
-          <div class="photo">
-            <span class="edge"></span><span class="corner tl"></span><span class="corner br"></span>
-            <img src="andrea-xavier.jpg" alt="Dra. Andrea Xavier" onerror="this.style.display='none'"/>
-            <div class="ph-fallback"><span class="glow"></span><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg><span>Dra. Andrea Xavier</span></div>
-          </div>
           <div class="mc">
             <div class="mname">Dra. Andrea Xavier</div>
             <div class="mrole">Advogada · Sócia Fundadora · OAB/SP 114.842</div>
@@ -1342,11 +1322,6 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           </div>
         </div>
         <div class="member">
-          <div class="photo">
-            <span class="edge"></span><span class="corner tl"></span><span class="corner br"></span>
-            <img src="ines-ribeiro.jpg" alt="Dra. Inês Ribeiro" onerror="this.style.display='none'"/>
-            <div class="ph-fallback"><span class="glow"></span><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg><span>Dra. Inês Ribeiro</span></div>
-          </div>
           <div class="mc">
             <div class="mname">Dra. Inês Ribeiro</div>
             <div class="mrole">Advogada · Sócia</div>
@@ -1361,11 +1336,6 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
       </div>
       <div class="team team-3 stagger rv">
         <div class="member">
-          <div class="photo">
-            <span class="edge"></span><span class="corner tl"></span><span class="corner br"></span>
-            <img src="ana-paula.jpg" alt="Ana Paula" onerror="this.style.display='none'"/>
-            <div class="ph-fallback"><span class="glow"></span><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg><span>Ana Paula</span></div>
-          </div>
           <div class="mc">
             <div class="mname">Ana Paula</div>
             <div class="mrole">Especialista · Benefícios do INSS</div>
@@ -1373,11 +1343,6 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           </div>
         </div>
         <div class="member">
-          <div class="photo">
-            <span class="edge"></span><span class="corner tl"></span><span class="corner br"></span>
-            <img src="andre-lucas.jpg" alt="André Lucas" onerror="this.style.display='none'"/>
-            <div class="ph-fallback"><span class="glow"></span><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg><span>André Lucas</span></div>
-          </div>
           <div class="mc">
             <div class="mname">André Lucas</div>
             <div class="mrole">Estagiário de Direito</div>
@@ -1385,11 +1350,6 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           </div>
         </div>
         <div class="member">
-          <div class="photo">
-            <span class="edge"></span><span class="corner tl"></span><span class="corner br"></span>
-            <img src="marli-bernardo.jpg" alt="Marli Bernardo" onerror="this.style.display='none'"/>
-            <div class="ph-fallback"><span class="glow"></span><svg class="mono" viewBox="0 0 120 96"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg><span>Marli Bernardo</span></div>
-          </div>
           <div class="mc">
             <div class="mname">Marli Bernardo</div>
             <div class="mrole">Assistente Jurídica</div>
@@ -2180,9 +2140,6 @@ function setLang(lang){
  if(sw)sw.classList.toggle('is-en',lang==='en');
  window._XRRLANG=lang;try{localStorage.setItem('xrr_lang',lang);}catch(e){}}
 function toggleLang(){setLang((window._XRRLANG==='en')?'pt':'en');}
-/* bloqueia menu "salvar imagem" e arrastar nas fotos da equipe */
-document.addEventListener('contextmenu',function(e){if(e.target.closest&&e.target.closest('.duo-card,.member .photo,.portrait'))e.preventDefault();});
-document.addEventListener('dragstart',function(e){if(e.target.tagName==='IMG'&&e.target.closest&&e.target.closest('.duo-card,.member .photo,.portrait'))e.preventDefault();});
 </script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body>

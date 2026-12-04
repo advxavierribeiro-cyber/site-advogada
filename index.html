@@ -415,8 +415,7 @@ body{padding-top:var(--alert-h)}
 .value p{color:var(--text-soft);font-weight:300;font-size:var(--fs-body)}
 
 /* ============ EQUIPE ============ */
-.team{display:grid;gap:clamp(22px,2.4vw,30px);max-width:880px;margin:0 auto}
-.team.team-3{max-width:1080px}
+.team{display:grid;gap:clamp(22px,2.4vw,30px);max-width:1080px;margin:0 auto}
 @media(min-width:720px){.team.team-3{grid-template-columns:repeat(3,1fr)}}
 
 /* ============ PORTAL DE CONTEÚDO (artigos) ============ */
@@ -461,6 +460,7 @@ body{padding-top:var(--alert-h)}
 .member{background:#fff;border:1px solid var(--line);border-radius:8px;transition:.45s var(--ease);overflow:hidden}
 .member:hover{transform:translateY(-6px);box-shadow:0 42px 80px -46px rgba(20,37,46,.55);border-color:rgba(194,160,90,.5)}
 .member{border-top:3px solid var(--gold)}
+.member .mc::before{content:attr(data-i);display:flex;align-items:center;justify-content:center;width:56px;height:56px;margin-bottom:20px;border-radius:50%;background:linear-gradient(160deg,#1b3743,#0f1c24);border:1px solid rgba(194,160,90,.55);color:var(--gold-soft);font-family:'Playfair Display',serif;font-size:1.15rem;letter-spacing:.04em}
 .member .mc{padding:clamp(22px,2vw,28px)}
 .member .mname{font-family:'Playfair Display',serif;font-size:clamp(1.3rem,1.1rem + .8vw,1.6rem);color:var(--ink)}
 .member .mrole{font-family:'Cinzel',serif;font-size:10px;letter-spacing:.13em;text-transform:uppercase;color:var(--gold-deep);margin-top:8px}
@@ -1314,7 +1314,7 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
     <div class="wrap">
       <div class="team stagger rv">
         <div class="member">
-          <div class="mc">
+          <div class="mc" data-i="AX">
             <div class="mname">Dra. Andrea Xavier</div>
             <div class="mrole">Advogada · Sócia Fundadora · OAB/SP 114.842</div>
             <p class="mbio">Há mais de três décadas atuando com igual domínio técnico em todas as áreas do escritório, do Previdenciário ao Imobiliário, unindo experiência, visão estratégica e um atendimento verdadeiramente próximo a cada cliente.</p>
@@ -1322,7 +1322,7 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           </div>
         </div>
         <div class="member">
-          <div class="mc">
+          <div class="mc" data-i="IR">
             <div class="mname">Dra. Inês Ribeiro</div>
             <div class="mrole">Advogada · Sócia</div>
             <p class="mbio">Sócia do escritório, atua na condução estratégica de processos judiciais e consultivos em todas as áreas de atuação da banca, com rigor técnico, versatilidade e atendimento próximo a cada cliente.</p>
@@ -1330,27 +1330,27 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
         </div>
       </div>
 
-      <div class="sec-head solo rv" style="margin:clamp(48px,6vw,84px) auto clamp(26px,3vw,38px)">
+      <div class="sec-head solo rv" style="max-width:1080px;gap:0;margin:clamp(48px,6vw,84px) auto clamp(26px,3vw,38px)">
         <span class="eyebrow">Equipe de apoio</span>
         <h2 style="font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);margin-top:14px">Quem cuida de cada detalhe.</h2>
       </div>
       <div class="team team-3 stagger rv">
         <div class="member">
-          <div class="mc">
+          <div class="mc" data-i="AP">
             <div class="mname">Ana Paula</div>
             <div class="mrole">Especialista · Benefícios do INSS</div>
             <p class="mbio">Especialista em processos administrativos junto ao INSS, conduz cada requerimento de benefício com agilidade, precisão técnica e atenção a cada detalhe.</p>
           </div>
         </div>
         <div class="member">
-          <div class="mc">
+          <div class="mc" data-i="AL">
             <div class="mname">André Lucas</div>
             <div class="mrole">Estagiário de Direito</div>
             <p class="mbio">Atua na pesquisa jurídica, no acompanhamento processual e na organização de cada caso, contribuindo com rigor técnico e dedicação em cada etapa.</p>
           </div>
         </div>
         <div class="member">
-          <div class="mc">
+          <div class="mc" data-i="MB">
             <div class="mname">Marli Bernardo</div>
             <div class="mrole">Assistente Jurídica</div>
             <p class="mbio">Responsável pela organização de documentos, prazos e pelo atendimento diário, assegurando que cada caso avance com ordem, agilidade e tranquilidade para o cliente.</p>

@@ -168,3 +168,6 @@ h1,h2,h3,h4{font-family:'Playfair Display',serif;font-weight:500;line-height:1.1
 .alerta .al-curto{display:none}
 @media(max-width:980px){.alerta{font-size:11.5px;gap:7px}.alerta .al-longo{display:none}.alerta .al-curto{display:inline}}
 .alerta b,.nowrap{white-space:nowrap}
+
+/* monograma antigo: nao usar */
+.mono{display:none!important}

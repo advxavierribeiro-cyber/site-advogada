@@ -246,7 +246,8 @@ body{padding-top:var(--alert-h)}
 .portrait::before{content:"";position:absolute;inset:-14px;border:1px solid rgba(194,160,90,.34);border-radius:10px;pointer-events:none}
 /* sócias na home (sem fotos, por segurança: golpistas usavam as imagens) */
 .socias{width:100%;max-width:480px;justify-self:center;border-radius:8px;padding:clamp(28px,3vw,42px);background:radial-gradient(circle at 80% 0,rgba(194,160,90,.14),transparent 55%),linear-gradient(160deg,#1b3743,#0f1c24);box-shadow:0 42px 72px -48px rgba(15,28,36,.65);border:1px solid rgba(231,216,181,.16)}
-.socias .mono{display:block;width:60px;height:48px}
+.socias-logo{display:block;width:min(250px,100%);height:auto;margin-bottom:6px}
+.mono{display:none!important}
 .socia{padding:22px 0;border-bottom:1px solid rgba(231,216,181,.18)}
 .socia:last-child{border-bottom:0;padding-bottom:0}
 .socia .mname{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,1.1rem + .7vw,1.55rem);color:var(--paper);line-height:1.2}
@@ -816,10 +817,10 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
         </div>
       </div>
       <div class="socias rv d2">
-        <svg class="mono" viewBox="0 0 120 96" aria-hidden="true"><text x="42" y="74" text-anchor="middle" fill="#c2a05a" font-family="'Playfair Display',serif" font-weight="600" font-size="92">X</text><text x="74" y="74" text-anchor="middle" fill="#e7d8b5" font-family="'Playfair Display',serif" font-weight="600" font-size="92">R</text></svg>
+        <img class="socias-logo" src="/logo-nova.png" alt="Xavier Ribeiro &amp; Ribeiro"/>
         <div class="socia">
           <div class="mname">Dra. Andrea Xavier</div>
-          <div class="mrole">Advogada · Sócia Fundadora · OAB/SP 114.842</div>
+          <div class="mrole">Advogada · Sócia Fundadora</div>
         </div>
         <div class="socia">
           <div class="mname">Dra. Inês Ribeiro</div>
@@ -1324,7 +1325,7 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
         <div class="member">
           <div class="mc" data-i="AX">
             <div class="mname">Dra. Andrea Xavier</div>
-            <div class="mrole">Advogada · Sócia Fundadora · OAB/SP 114.842</div>
+            <div class="mrole">Advogada · Sócia Fundadora</div>
             <p class="mbio">Há mais de três décadas atuando com igual domínio técnico em todas as áreas do escritório, do Previdenciário ao Imobiliário, unindo experiência, visão estratégica e um atendimento verdadeiramente próximo a cada cliente.</p>
             <a class="link-gold" href="/andrea-marcia-xavier-ribeiro" style="margin-top:10px;font-size:11px;display:inline-block">Saiba mais →</a>
           </div>

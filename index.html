@@ -248,6 +248,7 @@ body{padding-top:var(--alert-h)}
 .socias{width:100%;max-width:480px;justify-self:center;border-radius:8px;padding:clamp(28px,3vw,42px);background:radial-gradient(circle at 80% 0,rgba(194,160,90,.14),transparent 55%),linear-gradient(160deg,#1b3743,#0f1c24);box-shadow:0 42px 72px -48px rgba(15,28,36,.65);border:1px solid rgba(231,216,181,.16)}
 .socias-logo{display:block;width:min(250px,100%);height:auto;margin-bottom:6px}
 .mono{display:none!important}
+@media(min-width:1000px) and (max-width:1439px){.hdr .nav{gap:13px}.hdr .nav a{font-size:10px;letter-spacing:.03em}.hdr .brand-logo{max-width:190px;height:auto}}
 .socia{padding:22px 0;border-bottom:1px solid rgba(231,216,181,.18)}
 .socia:last-child{border-bottom:0;padding-bottom:0}
 .socia .mname{font-family:'Playfair Display',serif;font-size:clamp(1.25rem,1.1rem + .7vw,1.55rem);color:var(--paper);line-height:1.2}
@@ -738,7 +739,8 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
       <a id="nav-areas" href="#areas" onclick="go('areas',event)">Áreas de Atuação</a>
       <a id="nav-entenda-seus-direitos" href="#entenda-seus-direitos" onclick="go('entenda-seus-direitos',event)">Entenda seus Direitos</a>
       <a id="nav-equipe" href="#equipe" onclick="go('equipe',event)">Equipe</a>
-      <a id="nav-contato" href="#contato" onclick="go('contato',event)">Contato</a>
+      <a id="nav-faq" href="/faq">FAQ</a>
+      <a id="nav-contato"href="#contato" onclick="go('contato',event)">Contato</a>
     </nav>
   </div>
 </header>
@@ -1641,7 +1643,7 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
             <span class="brand-txt"><span class="brand-name">XAVIER RIBEIRO &amp; RIBEIRO</span><span class="brand-sub">Sociedade de Advogados</span></span>
           </span>
         </a>
-        <p class="foot-desc">Sociedade de advogados em São José dos Campos e região do Vale do Paraíba, com atuação em Direito Previdenciário, Trabalhista, Imobiliário, Sucessório e Inventários e Indenizações e Responsabilidade Civil.</p>
+        <p class="foot-desc">Advogados e advogadas em São José dos Campos e Campos do Jordão, com atendimento próximo em cada etapa do seu caso.</p>
       </div>
       <div>
         <h4>Navegação</h4>
@@ -1651,6 +1653,7 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           <a href="#areas" onclick="go('areas',event)">Áreas de Atuação</a>
           <a href="#entenda-seus-direitos" onclick="go('entenda-seus-direitos',event)">Entenda seus Direitos</a>
           <a href="#equipe" onclick="go('equipe',event)">Equipe</a>
+          <a href="/faq">FAQ</a>
           <a href="#contato" onclick="go('contato',event)">Contato</a>        </div>
       </div>
       <div>
@@ -1659,13 +1662,14 @@ h1,h2,h3,h4,blockquote{text-wrap:balance}
           <div><div class="fl">WhatsApp oficial</div><a class="fv" href="https://wa.me/5512997434181?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20uma%20consulta." target="_blank" rel="noopener">(12) 99743-4181</a></div>
           <div><div class="fl">Telefone</div><a class="fv" href="tel:+5512997434181">(12) 99743-4181</a></div>
           <div><div class="fl">E-mail</div><a class="fv" href="mailto:adv.xavierribeiro@gmail.com">adv.xavierribeiro@gmail.com</a></div>
-          <div><div class="fl">Endereço</div><div class="fv">Rua Pascoal Moreira, 48 · Jardim Nova América<br>São José dos Campos&nbsp;—&nbsp;SP</div></div>
-          <div><div class="fl">Horário</div><div class="fv">Segunda a sexta · das 09:00 às 18:00</div></div>
+          <div><div class="fl">Instagram</div><a class="fv" href="https://www.instagram.com/xavierribeiroadvogados" target="_blank" rel="noopener">@xavierribeiroadvogados</a></div>
         </div>
       </div>
     </div>
-    <style>.foot-temas{display:flex;flex-wrap:wrap;gap:8px 20px;padding:22px 0;margin-top:8px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}.foot-temas a{color:inherit;opacity:.8;text-decoration:none}</style>
-    <nav class="foot-temas" aria-label="Temas e unidades"><a href="/planejamento-de-aposentadoria">Aposentadoria</a><a href="/beneficio-negado-inss">Benefício negado pelo INSS</a><a href="/beneficios-por-incapacidade">Auxílio-doença e invalidez</a><a href="/auxilio-acidente">Auxílio-acidente</a><a href="/ppp-aposentadoria-especial">PPP e aposentadoria especial</a><a href="/revisao-de-beneficio-inss">Revisão de benefício</a><a href="/limbo-previdenciario">Limbo previdenciário</a><a href="/verbas-rescisorias">Verbas rescisórias</a><a href="/horas-extras">Horas extras</a><a href="/reconhecimento-de-vinculo">Reconhecimento de vínculo</a><a href="/rescisao-indireta">Rescisão indireta</a><a href="/acidente-de-trabalho">Acidente de trabalho</a><a href="/doenca-ocupacional">Doença ocupacional</a><a href="/advogado-previdenciario-sao-jose-dos-campos">Previdenciário em São José dos Campos</a><a href="/advogado-trabalhista-sao-jose-dos-campos">Trabalhista em São José dos Campos</a><a href="/advogado-previdenciario-campos-do-jordao">Previdenciário em Campos do Jordão</a><a href="/advogado-trabalhista-campos-do-jordao">Trabalhista em Campos do Jordão</a></nav>
+    <style>.foot-top{border-bottom:0;padding-bottom:30px}.foot-golpe{border:1px solid rgba(194,160,90,.35);border-radius:6px;padding:13px 18px;font-size:13px;line-height:1.6}.foot-golpe b{color:var(--gold-soft)}.foot-mais{margin-top:20px;font-size:13px}.foot-mais summary{cursor:pointer;color:var(--gold-soft)}.foot-temas{display:flex;flex-wrap:wrap;gap:8px 20px;padding:14px 0 0}.foot-temas a{color:inherit;opacity:.8;text-decoration:none}.foot-end{margin-top:20px;padding-top:20px;border-top:1px solid rgba(231,216,181,.12);font-size:12px;line-height:1.8;color:rgba(246,243,236,.6)}.foot-bottom{padding-top:14px}.foot-bottom .badge{display:none}</style>
+    <p class="foot-golpe"><b>Cuidado com golpes:</b> o único WhatsApp do escritório é <span style="white-space:nowrap">(12) 99743-4181</span>. Desconfie de outros números ou pedidos de pagamento em nosso nome.</p>
+    <details class="foot-mais"><summary>Ver todos os assuntos</summary><nav class="foot-temas" aria-label="Temas e unidades"><a href="/planejamento-de-aposentadoria">Aposentadoria</a><a href="/beneficio-negado-inss">Benefício negado pelo INSS</a><a href="/beneficios-por-incapacidade">Auxílio-doença e invalidez</a><a href="/auxilio-acidente">Auxílio-acidente</a><a href="/ppp-aposentadoria-especial">PPP e aposentadoria especial</a><a href="/revisao-de-beneficio-inss">Revisão de benefício</a><a href="/limbo-previdenciario">Limbo previdenciário</a><a href="/verbas-rescisorias">Verbas rescisórias</a><a href="/horas-extras">Horas extras</a><a href="/reconhecimento-de-vinculo">Reconhecimento de vínculo</a><a href="/rescisao-indireta">Rescisão indireta</a><a href="/acidente-de-trabalho">Acidente de trabalho</a><a href="/doenca-ocupacional">Doença ocupacional</a><a href="/advogado-previdenciario-sao-jose-dos-campos">Previdenciário em São José dos Campos</a><a href="/advogado-trabalhista-sao-jose-dos-campos">Trabalhista em São José dos Campos</a><a href="/advogado-previdenciario-campos-do-jordao">Previdenciário em Campos do Jordão</a><a href="/advogado-trabalhista-campos-do-jordao">Trabalhista em Campos do Jordão</a><a href="/advogado-imobiliario-sao-jose-dos-campos">Imobiliário</a><a href="/direito-sucessorio-inventario-sao-jose-dos-campos">Inventário e sucessões</a><a href="/indenizacoes-responsabilidade-civil-sao-jose-dos-campos">Indenizações</a><a href="/xavier-ribeiro-campos-do-jordao">Unidade Campos do Jordão</a><a href="/andrea-marcia-xavier-ribeiro">Dra. Andrea Xavier</a></nav></details>
+    <p class="foot-end">Rua Pascoal Moreira, 48 · Jardim Nova América · São José dos Campos/SP · CEP 12242-670<br>Av. Januário Miraglia, 650, Sala 13 · Campos do Jordão/SP<br>Segunda a sexta, das 9h às 18h</p>
     <div class="foot-bottom">
       <span class="badge"><svg viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg><span>São José dos Campos · Vale do Paraíba&nbsp;·&nbsp;SP</span></span>
       <a class="foot-priv" href="#privacidade" onclick="go('privacidade',event)">Política de Privacidade e Cookies</a>

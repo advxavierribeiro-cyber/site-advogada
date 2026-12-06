@@ -1,5 +1,5 @@
 {
-  "rewrites": [ { "source": "/faq", "destination": "/faq.html" },
+  "rewrites": [ { "source": "/direitos-profissionais-de-limpeza", "destination": "/direitos-profissionais-de-limpeza.html" }, { "source": "/direitos-profissionais-de-enfermagem", "destination": "/direitos-profissionais-de-enfermagem.html" }, { "source": "/direitos-do-vigilante", "destination": "/direitos-do-vigilante.html" }, { "source": "/faq", "destination": "/faq.html" },
     {
       "source": "/cartao",
       "destination": "/cartao.html"

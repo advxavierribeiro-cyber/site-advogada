@@ -67,15 +67,29 @@
 </div></div>
 <div class="section bg-paper"><div class="wrap">
 <style>
-.fq-busca{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:26px clamp(18px,3vw,32px);margin:0 auto 34px;max-width:52rem}
-.fq-busca label{display:block;font-family:'Cinzel',serif;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-deep);margin-bottom:12px}
-.fq-linha{display:flex;gap:10px;flex-wrap:wrap}
-.fq-linha input{flex:1 1 260px;font:inherit;font-size:16px;padding:14px 16px;border:1px solid #d6cdb8;border-radius:6px;background:#fff;color:var(--ink)}
-.fq-linha input:focus{outline:2px solid var(--gold);outline-offset:1px}
-.fq-linha select{flex:1 1 220px;min-width:0;max-width:100%;font:inherit;font-size:15px;padding:13px 12px;border:1px solid #d6cdb8;border-radius:6px;background:#fff;color:var(--ink)}
-.fq-ex{font-size:13.5px;color:#6b6a63;margin:12px 0 0}
-.fq-ex button{font:inherit;font-size:13.5px;background:none;border:0;border-bottom:1px dotted var(--gold-deep);color:var(--gold-deep);cursor:pointer;padding:0;margin:0 4px}
-.fq-aviso{font-size:12.5px;color:#7a786f;margin:12px 0 0}
+.fq-ask{max-width:48rem;margin:0 auto;background:#fff;border:1px solid var(--line);box-shadow:0 18px 40px -24px rgba(15,28,36,.35)}
+.fq-ask-h{display:flex;align-items:center;gap:16px;background:var(--petrol-deep);padding:26px clamp(18px,3vw,32px)}
+.fq-ask-h svg{width:28px;height:28px;flex:none;color:var(--gold)}
+.fq-ask-h small{display:block;font-size:11px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.fq-ask-h strong{display:block;font-family:'Playfair Display',serif;font-weight:400;font-size:clamp(1.15rem,1rem + .5vw,1.4rem);color:#fff;margin-top:4px}
+.fq-chips{padding:18px clamp(18px,3vw,32px) 22px;border-top:0}
+.fq-chips p{margin:0 0 10px;font-size:13px;color:var(--text-soft)}
+.fq-chips div{display:flex;flex-wrap:wrap;gap:8px}
+.fq-chips button{font:inherit;font-size:14px;text-align:left;background:#fff;border:1px solid var(--line);color:var(--ink);padding:10px 16px;cursor:pointer;transition:border-color .2s,color .2s}
+.fq-chips button:hover{border-color:var(--gold);color:var(--gold-deep)}
+.fq-ask-in{display:flex;gap:10px;align-items:center;background:var(--paper-2);border-top:1px solid var(--line);padding:14px 16px 14px clamp(18px,3vw,28px)}
+.fq-ask-in input{flex:1;min-width:0;font:inherit;font-size:16px;border:0;background:transparent;color:var(--ink);padding:8px 0}
+.fq-ask-in input:focus{outline:none}
+.fq-ask-in button{flex:none;width:44px;height:44px;border:0;background:var(--petrol-deep);color:#fff;font-size:18px;cursor:pointer}
+.fq-ask-in button:hover{background:var(--petrol)}
+.fq-aviso{max-width:48rem;margin:12px auto 0;text-align:center;font-size:12.5px;color:#7a786f}
+.fq-linha{display:flex;gap:12px;flex-wrap:wrap;max-width:52rem;margin:44px auto 16px}
+.fq-linha label{flex:1 1 300px;position:relative;display:block}
+.fq-linha input{width:100%;font:inherit;font-size:16px;padding:16px 46px 16px 18px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+.fq-linha label svg{position:absolute;right:16px;top:50%;width:18px;height:18px;transform:translateY(-50%);color:var(--gold-deep);pointer-events:none}
+.fq-linha input:focus,.fq-linha select:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fq-linha select{flex:1 1 220px;min-width:0;max-width:100%;font:inherit;font-size:15px;padding:15px 14px;border:1px solid var(--line);background:#fff;color:var(--ink)}
+@media(max-width:600px){.fq-chips button{width:100%}}
 .fq-status{max-width:52rem;margin:0 auto 10px;font-size:13.5px;color:#6b6a63;min-height:1.2em}
 .fq-lista{max-width:52rem;margin:0 auto}
 .fq-grupo{margin-bottom:34px}
@@ -89,14 +103,15 @@
 .fq-nao{margin-top:40px}
 .faq-item.fq summary{padding-right:34px}
 </style>
-<form class="fq-busca" id="fqForm" role="search" autocomplete="off">
-  <label for="fqQ">Tire sua dúvida</label>
-  <div class="fq-linha">
-    <input id="fqQ" type="search" placeholder="Ex.: meu auxílio-doença foi cortado, e agora?" aria-describedby="fqAviso"/>
-    <select id="fqCat" aria-label="Filtrar por assunto"><option value="">Todos os assuntos</option><option value="atendimento">Atendimento, honorários e segurança</option><option value="aposentadoria">Aposentadoria e planejamento</option><option value="beneficios">Benefícios negados, incapacidade, BPC e pensão</option><option value="revisao">Revisão de benefício</option><option value="especial">Aposentadoria especial e PPP</option><option value="trabalhista">Direitos trabalhistas</option><option value="acidente">Acidente e doença do trabalho</option><option value="civel">Imóveis, inventário e indenizações</option></select>
-  </div>
-  <p class="fq-ex">Exemplos: <button type="button">benefício negado</button> · <button type="button">horas extras</button> · <button type="button">inventário</button> · <button type="button">BPC</button> · <button type="button">golpe</button></p>
-  <p class="fq-aviso" id="fqAviso">As respostas são informativas e não substituem a análise do seu caso por um advogado ou advogada.</p>
+<form class="fq-ask" id="fqAsk" autocomplete="off">
+  <div class="fq-ask-h"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M21 12a8 8 0 0 1-8 8H4l2.5-3A8 8 0 1 1 21 12Z"/><path d="M8.5 10.5h7M8.5 14h4.5"/></svg><div><small>Tire sua dúvida</small><strong>Pergunte com as suas palavras.</strong></div></div>
+  <div class="fq-chips"><p>Por exemplo:</p><div><button type="button">O INSS negou meu benefício, o que fazer?</button><button type="button">Fiz horas extras e não recebi, o que fazer?</button><button type="button">Fui demitido, quais verbas devo receber?</button><button type="button">Quem tem direito ao BPC/LOAS?</button><button type="button">Como funciona o inventário?</button><button type="button">Recebi mensagem de outro número, é golpe?</button></div></div>
+  <div class="fq-ask-in"><input id="fqAskQ" type="text" placeholder="Escreva a sua dúvida..." aria-label="Escreva a sua dúvida"/><button type="submit" aria-label="Buscar resposta">→</button></div>
+</form>
+<p class="fq-aviso">As respostas são informativas e não substituem a análise do seu caso por um advogado ou advogada.</p>
+<form class="fq-linha" id="fqForm" role="search" autocomplete="off">
+  <label><input id="fqQ" type="search" placeholder="Buscar: aposentadoria, rescisão, inventário, BPC..." aria-label="Buscar nas dúvidas"/><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></label>
+  <select id="fqCat" aria-label="Filtrar por assunto"><option value="">Todos os assuntos</option><option value="atendimento">Atendimento, honorários e segurança</option><option value="aposentadoria">Aposentadoria e planejamento</option><option value="beneficios">Benefícios negados, incapacidade, BPC e pensão</option><option value="revisao">Revisão de benefício</option><option value="especial">Aposentadoria especial e PPP</option><option value="trabalhista">Direitos trabalhistas</option><option value="acidente">Acidente e doença do trabalho</option><option value="civel">Imóveis, inventário e indenizações</option></select>
 </form>
 <p class="fq-status" id="fqStatus" aria-live="polite"></p>
 <div class="fq-lista" id="fqLista">
@@ -406,7 +421,10 @@
   var tmr; q.addEventListener('input',function(){clearTimeout(tmr);tmr=setTimeout(filtrar,150);});
   cat.addEventListener('change',filtrar);
   document.getElementById('fqForm').addEventListener('submit',function(e){e.preventDefault();filtrar();var p=document.querySelector('.fq:not([hidden])');if(p)p.scrollIntoView({behavior:'smooth',block:'center'});});
-  [].forEach.call(document.querySelectorAll('.fq-ex button'),function(b){b.addEventListener('click',function(){q.value=b.textContent.replace(/[“”"]/g,'');filtrar();});});
+  var aq=document.getElementById('fqAskQ');
+  function perguntar(t){q.value=t;cat.value='';filtrar();var p=document.querySelector('.fq:not([hidden])')||document.getElementById('fqVazio');if(p)p.scrollIntoView({behavior:'smooth',block:'center'});}
+  document.getElementById('fqAsk').addEventListener('submit',function(e){e.preventDefault();if(aq.value.trim())perguntar(aq.value.trim());});
+  [].forEach.call(document.querySelectorAll('.fq-chips button'),function(b){b.addEventListener('click',function(){aq.value=b.textContent;perguntar(b.textContent);});});
   itens.forEach(function(d){d.addEventListener('toggle',function(){if(d.open)itens.forEach(function(o){if(o!==d)o.open=false;});});});
   var h=location.hash.slice(1); if(h){var el=document.getElementById(h); if(el&&el.tagName==='DETAILS'){el.open=true;}}
   filtrar();
